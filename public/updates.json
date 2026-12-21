@@ -1,9 +1,81 @@
 {
   "status": "partial",
-  "lastAttempt": "2026-12-20T05:52:27+00:00",
-  "lastSuccess": "2026-12-20T05:52:27+00:00",
+  "lastAttempt": "2026-12-21T06:49:19+00:00",
+  "lastSuccess": "2026-12-21T06:49:19+00:00",
   "schedule": "每日北京时间 09:00 / 首尔 10:00（GitHub Actions 可能延迟）",
   "items": [
+    {
+      "title": "서울경제진흥원, ‘2026 서울콘’ 개최, 글로벌 K-컬처로 연말 달군다 - 이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tcVZzZDFaU1dTdVE2bkFnWnY2ZzlnMUhDRERsN0JaMW5xOHJvV2draUNGMHRJbGtXanZKNGxrekYtRXRmSzJvUS1zMmQwUG16U0JFQWJBUUZ2bGg5NFlkajg3RElfbzRkYTNsd0J1ZVbSAXRBVV95cUxQY21HQzM3Y3NRUXhkZmdIbGd1UUFkRzFiWHdmdnUyeWxwdmtyckx5eE1UeUxJRmVJVG1zRTFuc1lNUlF2SVNXMGM2WG5zZUhWRTNfVm1RZ1lOVDBMYWRERTJBc2xpTTVvS25qVE9URHE1VkplVQ?oc=5",
+      "source": "이뉴스투데이",
+      "publishedAt": "2026-12-21T02:35:00+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "'2026 서울콘' 문화와 산업 잇는다... 서울 기업 글로벌 홍보·판로 확대 지원 - 비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EVVdPNnlsUmRPd3BmWk5kdnJQUXJZSzctXzJIaWp6Q3VOQVpUdGRNNk5RWHhFMGhhWWdEZXZiYTdXUzVReU1CUkNBMDFRT3hMYy1fZ1hDLVVDMWo4VHowM0hmdmFET08tY1A1Y0c3Y0lOXzI4REstcV9RNTI?oc=5",
+      "source": "비욘드포스트",
+      "publishedAt": "2026-12-21T01:43:25+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "연말 DDP서 K-POP 공연·새해 카운트다운... '2026 서울콘' 열린다 - 글로벌에픽",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZUV8tRTJvOFhIOVVqbnhlS3NidWs3WnR2dklKSWc4cVVLV3VCX21Jc2RjVXZ5MDZTR3lIdzFnOHBMZmJHMnJsd0Q3ekFNSVRFdUd2WDdKS2o1NWwxaW5fZFdTWmQxQUxTWm13cmM1U3RSeVRSQ0I1cGRwRlg?oc=5",
+      "source": "글로벌에픽",
+      "publishedAt": "2026-12-21T01:41:59+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "‘2026 서울콘’... 전 세계 크리에이터&시민 함께 즐기는 연말 DDP 축제의 장 - 시선뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S2RsWkZxTjlMbnVLcHpxbmlKREZhVHZxUWN3YUluOGhaRVNmZHVqRjNPUVlNN19qMTJGbGM0VC1ZNWUwNWdoUndvb2pkR0N3bTdDNzNrZWZwRWZiNUM3SGMwWFotYUFiNFZ1V2xn0gFyQVVfeXFMTnhVSjhuT0c0UTFUd2hxWER0czRkUXdnUlNKczdFRkF3WnhrN1JVYUZMYVdhYk9EN05VRkNHTGZMOHJYd3hnYWNqd0NaUmtnUms1RVJ3MjZ1cExUY0ZJWmtGUXhjc2twS0lqckhQOGJOZmFn?oc=5",
+      "source": "시선뉴스",
+      "publishedAt": "2026-12-21T01:38:57+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "글로벌 크리에이터 참여하는 ‘2026 서울콘’ 29일 개막… DDP서 K-컬처 축제 - 스타데일리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KX0s1emtycDNxR2RPVFhzVFJ2M0NaX3c0TFlvQm55dzAtbXhZRnJHdWVDa1QyUEJGMWdlSXJxNEJleUczcHowUjNMZUNRMnBBRGVsZWJzLUlMMEFtRElTRzN0VTF3TzlrQlluenJuZnhIcTVD?oc=5",
+      "source": "스타데일리뉴스",
+      "publishedAt": "2026-12-21T01:19:53+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "2026년 마지막 밤 - 서울사랑",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xT2NRRkgtbjNiWjQ0dHVKbExUb3ZqdVBFckRPUGt0Y3NmbzBmMWJaVmlRMFhrcVEyb3ZHUHZFWmRTcUFJZHVWa3pTNk5GWElL?oc=5",
+      "source": "서울사랑",
+      "publishedAt": "2026-12-20T17:47:21+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "[서울포커스] 청계천을 수놓는 '빛의 교향곡'… 2026 서울빛초롱축제 개막 - 서울시정일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93clo2RXYwdHdSX2pUWXBWbFhEYXVBY3BFSnAwT0EtV0JXbzBGWGNCR0Z5ckZBUFkzRjhoVkxsRGt0bExncjE0aFdEU1liVHVYMVg1czZMejRYYVB3ZXlvVm5JVlpVTHUzMUJF0gFvQVVfeXFMT05mVHdhTy1NYUlVVUpmZWZfS1VnMG9iZk55R243bGU5RklYUjU3V2pMTVdXcUxjdTk4MGtvQ0pKOXdXQVE1UWt4d3M1T2xnZUFsWkVzdHRzSHlxblVPZ094Y2YzYy1aUTBneFQ1YkhZ?oc=5",
+      "source": "서울시정일보",
+      "publishedAt": "2026-12-20T09:17:51+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "광화문광장서 2026 서울라이트 및 크리스마스 마켓 개최 - 아시아통신",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkNE9RZGhMazRnUXpaRWlNdFdzSFc3Y3dHX2NnQThfNU83OXJMcWNoWlBhMFYzVkh6ejNXelF4Q0I0blhUMHVSdHVzT2VUMHllbElCbW5xN05xVkU?oc=5",
+      "source": "아시아통신",
+      "publishedAt": "2026-12-20T09:12:20+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "title": "首爾光之祭典（서울라이트 광화문）好好看😍 - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JSzNUMnljLV9QbGpjdVFDZTMySHBRNGE1RVlud1I5Vml6bHY3UGg2VGtpVVE4bFpMemNCeTBtRW5ncjZjaTRkM0ZiRk94bndDbC15S1l1TmtJaHlLdXc?oc=5",
+      "source": "Instagram",
+      "publishedAt": "2026-12-19T15:10:01+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
     {
       "title": "2026 서울빛초롱축제와 광화문 마켓 종료일 - 브런치",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhdjViVDdrMHRCdlFpRDRGX0VZSFBHclpfMVpjckhoTWd1RW5MTTBpWm5aZFhSSXEwVV83QXpBTzlIUUJsVVJfa2NuWUduS1E?oc=5",
@@ -251,78 +323,6 @@
       "publishedAt": "2026-12-15T08:03:19+00:00",
       "discoveredAt": "2026-12-16T12:03:01+00:00",
       "status": "unverified"
-    },
-    {
-      "title": "47년 만에 누각 보수 마친 보신각서 2027년 정미년 연다 - 국제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RSzRycGxzdzdoa0duLVd2MnJ5SmQtbGIzOU4zQVFGVUh2VnNPMUVTMzR1OThhaWdTWjJDZ0o4VnZWTmExSWRoUFU0RGEtR0doMUtLRTZpdGp4bE9VZnpSQ1hNUFBDcHpidzBFOWJn?oc=5",
-      "source": "국제뉴스",
-      "publishedAt": "2026-12-15T08:03:12+00:00",
-      "discoveredAt": "2026-12-15T19:58:55+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "[K-TRAVEL (19)]서울 도심의 화려한 겨울밤 야경...빛으로 걷는 여행 - 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5teVFienh1QzRnVW9ZenlyTU4zMDJicUxsanN2cnFjNWNFX05NUlFISUZOeGdOenhKQVJLb3JjbnBtemNmVkN2UWFqYjhZVHI4U1VEU1I0MHNkX3piOFlOQWI3QTU5WEpYTzZnWFlSdV9wNFlaRXZnRVY3Qk1fejQ?oc=5",
-      "source": "스타뉴스",
-      "publishedAt": "2026-12-15T07:43:24+00:00",
-      "discoveredAt": "2026-12-15T19:58:55+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "[여담:旅談]서울빛초롱축제, 걸어서 감상하는 1.1km의 교향곡 - 스포츠동아",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xN1NBdmZ6UHljRnVrS29XREh5OGNpV1BhNTN2c0YtYlY5N0hqSTB3V21XOE9vc255WXZZLU0zc21sbVE4Q091aG9yX0paak1FelVwVzViemZia0ZZT01DdUU0cGZodEg3SkJZazBmcw?oc=5",
-      "source": "스포츠동아",
-      "publishedAt": "2026-12-15T07:11:35+00:00",
-      "discoveredAt": "2026-12-15T19:58:55+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "Photo by 姊妹部屋_Sister_Beauty (@sister_beauty_702) · December 15, 2026 - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TXAwVFRQRDRNYmVPUGNmekVyUHpJTDF6c3laaGFBRHZMY0Mtd2NTQndIOUZWejBodlhkMElKODktcTU0MFotdmM5WHFTVlItYUE?oc=5",
-      "source": "Instagram",
-      "publishedAt": "2026-12-15T06:36:41+00:00",
-      "discoveredAt": "2026-12-16T12:03:01+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "【演出公布】Hanbin Kim 第 5 次個人演唱會《Take Five》落腳首爾弘大 Rolling Hall 🎤 公演重點 • 韓國音樂人 Hanbin Kim（한빈킴）個人演唱會第 5 回 • 演出名稱《Take Five》，演出者僅 Hanbin Kim 一組 • 同時作為 Rolling Hall 32 週年紀念公演 🗓 時間與場地 • 2027 年 - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2UFEyMld0dDFnR25Mc1JCclZ0UmZTMThYM0xlOGpuZ2ZWWHg4bTRzT3BaNlM1RzI3dEQyTERvMTRFUUQ3cldQemRaZngtaWlsenc?oc=5",
-      "source": "Instagram",
-      "publishedAt": "2026-12-15T05:43:44+00:00",
-      "discoveredAt": "2026-12-16T12:03:01+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "연말 분위기 물씬! 지금 광화문광장에선 크리스마스 마켓과 빛 축제가 한창 - 서울특별시",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oU2Y5Z2ZRVnN2azFyUTBPMkpqeTJUQ21aWExYZTZMTWJjWm44d0owMzFkbDE4V0NMc0pXMEFMUEZfc0JhOGZMaHJIZXRVNm9MWG5JTTRTNXA?oc=5",
-      "source": "서울특별시",
-      "publishedAt": "2026-12-15T05:17:21+00:00",
-      "discoveredAt": "2026-12-15T19:58:55+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "광화문이 특별해지는 순간, '서울라이트' 그리고 '광화문 마켓' 즐기기 - 서울특별시",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByYnRic3FmZ3NCRndneTVBQjdvNkxIVWtMeDdEN1V3WmNiVGNZT1BxY3hwNUdxeDlJXzFKR05zWGZveEJNa1pmWlBqNk1Cd1hIMGJ5VW5jQ24?oc=5",
-      "source": "서울특별시",
-      "publishedAt": "2026-12-15T04:00:00+00:00",
-      "discoveredAt": "2026-12-15T19:58:55+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "빙그레, 연말연시 맞아 바나나맛우유 신규 프로모션·에디션 공개 - 금융경제신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zQ3d2WnZabGpPcXJCSzNyZ0pieFpmUFJlWDZsQmQ2VWJGd21TV2pORGttMDNIcEVHZzh2U3NLWjMzNEpNbTBGRnp2QmZlLTQ2Z3Z6cUpzZm5SQ2taMFpsYzBxRW1VamEtRVpqONIBb0FVX3lxTE15RGFtYl9pSDlGSUhKbUhvbXU4SEM2dFpDUDdJaVZGcngtVGxFVHpHV2lsUWlvcE0tVktaTVA1dHNEWUpDbUpDVFRCZ080NndKT0dpVXVIaEFjVkNYQ1JHN1UxTEF2VHhxdWdnRE03OA?oc=5",
-      "source": "금융경제신문",
-      "publishedAt": "2026-12-14T23:05:00+00:00",
-      "discoveredAt": "2026-12-15T19:58:55+00:00",
-      "status": "unverified"
-    },
-    {
-      "title": "청계천 수놓은 빛의 교향곡과 광화문 산타마을, 2026 서울빛초롱축제·광화문 마켓 개막 - 이트레블뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9zWEtFMXcyUjBSak9iTk9uellrMTBzS3EzOTl3TVdpaWV0QzItUl9ELXBvekNUODJONENlMHgyV2NBV1FW?oc=5",
-      "source": "이트레블뉴스",
-      "publishedAt": "2026-12-14T20:26:00+00:00",
-      "discoveredAt": "2026-12-15T19:58:55+00:00",
-      "status": "unverified"
     }
   ],
   "sources": [
@@ -342,7 +342,7 @@
       "name": "DDP 跨年与 SEOULCon",
       "url": "https://news.google.com/rss/search?q=DDP+%EC%84%9C%EC%9A%B8%EC%BD%98+%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4+%222026%22+%222027%22&hl=ko&gl=KR&ceid=KR%3Ako",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "name": "清溪川冬季灯节",
@@ -354,7 +354,7 @@
       "name": "高阳 CDF 周边备选",
       "url": "https://news.google.com/rss/search?q=COUNTDOWN+FANTASY+%222026-2027%22&hl=ko&gl=KR&ceid=KR%3Ako",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "name": "首尔夜店 / 酒吧年末派对",
@@ -366,7 +366,7 @@
       "name": "首尔年末小型演出",
       "url": "https://news.google.com/rss/search?q=%EC%84%9C%EC%9A%B8+%ED%99%8D%EB%8C%80+%EC%86%A1%EB%85%84+%EA%B3%B5%EC%97%B0+%222026%22+%2212%EC%9B%94%22&hl=ko&gl=KR&ceid=KR%3Ako",
       "status": "ok",
-      "count": 11
+      "count": 12
     },
     {
       "name": "公开社交跨年线索",
@@ -452,18 +452,18 @@
   ],
   "officialPages": {
     "https://english.seoul.go.kr/": {
-      "sha256": "f04893e090c07ae378a26b36ddc351a258b37c1deb0e19678fd225aa88d69999",
-      "checkedAt": "2026-12-20T05:52:27+00:00",
+      "sha256": "df6018568df0ed5653cb4aaa8edb106d2826140399a595a13367d4e2fc75b591",
+      "checkedAt": "2026-12-21T06:49:19+00:00",
       "changed": true
     },
     "https://www.mintpaper.co.kr/": {
       "sha256": "217f119a38ebde2ebaea8cf3c77cbbe22a362f8f2c30d63da9c31667ce860dfc",
-      "checkedAt": "2026-12-20T05:52:27+00:00",
+      "checkedAt": "2026-12-21T06:49:19+00:00",
       "changed": false
     },
     "https://nol.yanolja.com/ticket/products/26014480": {
-      "sha256": "7c9de1135094c583451a41e6c8f483e0a434cf0ef5a3832ba3a73157237e704a",
-      "checkedAt": "2026-12-20T05:52:27+00:00",
+      "sha256": "73a6c7e6e5db74e941db1fd693d375b18ecc3080a552898298a64b5b9b05f6e7",
+      "checkedAt": "2026-12-21T06:49:19+00:00",
       "changed": true
     }
   },
@@ -620,176 +620,188 @@
     }
   ],
   "officialStatus": "ok",
-  "lastOfficialSuccess": "2026-12-20T05:52:27+00:00",
+  "lastOfficialSuccess": "2026-12-21T06:49:19+00:00",
   "nightlifeStatus": "partial",
-  "lastNightlifeSuccess": "2026-12-20T05:52:27+00:00",
+  "lastNightlifeSuccess": "2026-12-21T06:49:19+00:00",
   "socialLeads": [
     {
-      "url": "https://blog.naver.com/batu007/224498181396",
-      "source": "Naver · 韩网年末派对与酒吧",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/batu007",
-      "source": "Naver · 韩网年末派对与酒吧",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/dhrhfrhf2",
+      "url": "https://blog.naver.com/chaprok/224517662623",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/hyper-chain",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/myhyeonjjang",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/myhyeonjjang/224473757748",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/jwy204/224509582271",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/hyper-chain/224501351907",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/tripislands/224514527788",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/myhyeonjjang",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/ds5nhz",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/delta119/224509874118",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/hansong5155",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/jwy204",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/lpstock-blog",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/dhrhfrhf2/224469365521",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/hansong5155/224493647696",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/delta119",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/onsale7979",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/onsale7979/224491255103",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
-      "status": "unverified"
-    },
-    {
-      "url": "https://blog.naver.com/ds5nhz/224501671331",
-      "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/bestbangles/224500100979",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/hansong5155",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/hyper-chain/224501351907",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/myhyeonjjang/224473757748",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/chaprok",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
-      "url": "https://blog.naver.com/soratick",
+      "url": "https://blog.naver.com/onsale7979/224491255103",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/dhrhfrhf2/224469365521",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/soratick/224490721961",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/dlgusdnr0924",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/jwy204/224509582271",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/delta119",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/dhrhfrhf2",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/delta119/224509874118",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/ds5nhz/224501671331",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/onsale7979",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/soratick",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/li12nk/224524621623",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/dlgusdnr0924/224523955455",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/lpstock-blog/224503015344",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/hansong5155/224493647696",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/tripislands",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
       "url": "https://blog.naver.com/bestbangles",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     },
     {
-      "url": "https://blog.naver.com/chaprok/224517662623",
+      "url": "https://blog.naver.com/li12nk",
       "source": "Naver · 韩网演出与售票",
-      "discoveredAt": "2026-12-20T05:52:27+00:00",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/jwy204",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
+      "status": "unverified"
+    },
+    {
+      "url": "https://blog.naver.com/lpstock-blog",
+      "source": "Naver · 韩网演出与售票",
+      "discoveredAt": "2026-12-21T06:49:19+00:00",
       "status": "unverified"
     }
   ],
